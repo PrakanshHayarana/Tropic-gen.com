@@ -1,0 +1,1735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Tropic Gen | Affordable Fashion & Everyday Style</title>
+  <meta name="description" content="Discover affordable fashion and everyday style with Tropic Gen. Explore fashion finds, fresh looks and styles that fit your budget.">
+  <meta name="keywords" content="Tropic Gen, Tropic, affordable fashion, fashion finds, affordable clothing, everyday style, fashion">
+  <meta name="author" content="Tropic Gen">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0f2b22">
+
+  <link rel="canonical" href="https://prakanshhayarana.github.io/Tropic-gen.com/home.html">
+  <link rel="icon" type="image/png" href="logo.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tropic Gen | Affordable Fashion & Everyday Style">
+  <meta property="og:description" content="Discover affordable fashion and everyday style with Tropic Gen.">
+  <meta property="og:url" content="https://prakanshhayarana.github.io/Tropic-gen.com/home.html">
+  <meta property="og:image" content="https://prakanshhayarana.github.io/Tropic-gen.com/logo.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tropic Gen | Affordable Fashion & Everyday Style">
+  <meta name="twitter:description" content="Discover affordable fashion and everyday style with Tropic Gen.">
+  <meta name="twitter:image" content="https://prakanshhayarana.github.io/Tropic-gen.com/logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://api.github.com">
+  <link rel="preconnect" href="https://prakanshhayarana.github.io">
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Tropic Gen",
+    "alternateName": ["Tropic", "Tropic NEEV"],
+    "url": "https://prakanshhayarana.github.io/Tropic-gen.com/",
+    "logo": "https://prakanshhayarana.github.io/Tropic-gen.com/logo.png",
+    "email": "tropic.neev@gmail.com",
+    "sameAs": [
+      "https://www.instagram.com/tropic.neev/"
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --palm: #0f2b22;
+      --palm-deep: #081813;
+      --sand: #f2e9d8;
+      --papaya: #e8703a;
+      --cream: #fffaf0;
+      --muted: #647067;
+      --white: #ffffff;
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "DM Sans", Arial, sans-serif;
+      --page-pad: clamp(20px, 5vw, 76px);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      background: var(--sand);
+      color: var(--palm-deep);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    body.menu-open {
+      overflow: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    /* HEADER */
+
+    .site-header {
+      position: fixed;
+      inset: 0 0 auto;
+      z-index: 1000;
+      height: 82px;
+      padding: 0 var(--page-pad);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: var(--cream);
+      transition:
+        height .35s ease,
+        background .35s ease,
+        color .35s ease,
+        box-shadow .35s ease;
+    }
+
+    .site-header.scrolled {
+      height: 70px;
+      background: rgba(255, 250, 240, .94);
+      color: var(--palm);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 1px 0 rgba(15, 43, 34, .09);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      position: relative;
+      z-index: 1002;
+    }
+
+    .brand img {
+      width: 39px;
+      height: 39px;
+      object-fit: contain;
+    }
+
+    .brand-name {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -.8px;
+    }
+
+    .brand-name span {
+      font-family: var(--serif);
+      font-style: italic;
+      font-weight: 500;
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: clamp(22px, 3.4vw, 48px);
+    }
+
+    .main-nav a,
+    .menu-toggle {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+    }
+
+    .main-nav a {
+      position: relative;
+      padding: 8px 0;
+    }
+
+    .main-nav a:not(.menu-toggle)::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 2px;
+      width: 0;
+      height: 1px;
+      background: currentColor;
+      transition: width .3s ease;
+    }
+
+    .main-nav a:hover::after {
+      width: 100%;
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      border: 0;
+      background: none;
+      color: inherit;
+      cursor: pointer;
+    }
+
+    .menu-icon {
+      width: 21px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .menu-icon span {
+      display: block;
+      width: 21px;
+      height: 1.5px;
+      background: currentColor;
+      transition: transform .3s ease;
+    }
+
+    .menu-toggle[aria-expanded="true"] .menu-icon span:first-child {
+      transform: translateY(3.25px) rotate(45deg);
+    }
+
+    .menu-toggle[aria-expanded="true"] .menu-icon span:last-child {
+      transform: translateY(-3.25px) rotate(-45deg);
+    }
+
+    /* MENU OVERLAY */
+
+    .menu-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 1001;
+      background: var(--palm-deep);
+      color: var(--cream);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity .35s ease, visibility .35s ease;
+    }
+
+    .menu-overlay.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .menu-links {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 25px;
+      text-align: center;
+    }
+
+    .menu-links a {
+      font-family: var(--serif);
+      font-size: clamp(28px, 6vw, 48px);
+      transition: color .25s ease;
+    }
+
+    .menu-links a:hover {
+      color: var(--papaya);
+    }
+
+    /* HERO */
+
+    .hero {
+      min-height: min(850px, 100svh);
+      min-height: min(850px, 100vh);
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+      background: var(--palm-deep);
+      color: var(--cream);
+      padding: 150px var(--page-pad) 95px;
+    }
+
+    .hero-image {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 40%;
+      opacity: .75;
+      animation: heroImageIn 1.3s ease both;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(8, 24, 19, .76), rgba(8, 24, 19, .15) 80%),
+        linear-gradient(0deg, rgba(8, 24, 19, .55), transparent 60%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 800px;
+      animation: heroTextIn 1s .15s ease both;
+    }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 25px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 30px;
+      height: 1px;
+      background: var(--papaya);
+    }
+
+    .hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(55px, 9.2vw, 120px);
+      line-height: .98;
+      letter-spacing: -.055em;
+      font-weight: 500;
+      max-width: 850px;
+    }
+
+    .hero h1 em {
+      color: var(--sand);
+      font-weight: 500;
+    }
+
+    .hero-description {
+      max-width: 420px;
+      margin-top: 27px;
+      font-size: 14px;
+      line-height: 1.8;
+      color: rgba(255, 250, 240, .83);
+    }
+
+    .hero-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 20px;
+      margin-top: 36px;
+      padding-bottom: 9px;
+      border-bottom: 1px solid rgba(255, 250, 240, .7);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      transition: gap .3s ease, color .3s ease;
+    }
+
+    .hero-link:hover {
+      gap: 29px;
+      color: var(--papaya);
+    }
+
+    .hero-link span {
+      font-size: 18px;
+    }
+
+    .hero-side-note {
+      position: absolute;
+      z-index: 2;
+      right: var(--page-pad);
+      bottom: 98px;
+      writing-mode: vertical-rl;
+      font-size: 9px;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: rgba(255, 250, 240, .75);
+    }
+
+    /* INTRO */
+
+    .intro {
+      padding: clamp(85px, 12vw, 155px) var(--page-pad);
+      display: grid;
+      grid-template-columns: .7fr 1.3fr;
+      gap: 50px;
+      align-items: start;
+    }
+
+    .section-label {
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .19em;
+      text-transform: uppercase;
+    }
+
+    .intro h2 {
+      max-width: 820px;
+      font-family: var(--serif);
+      font-size: clamp(36px, 5.5vw, 68px);
+      line-height: 1.12;
+      letter-spacing: -.035em;
+      font-weight: 500;
+    }
+
+    .intro h2 em {
+      color: var(--papaya);
+    }
+
+    .intro-copy {
+      max-width: 500px;
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.9;
+    }
+
+    /* EDITORIAL FEATURE */
+
+    .editorial {
+      background: var(--palm);
+      color: var(--cream);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 600px;
+    }
+
+    .editorial-image-wrap {
+      min-height: 480px;
+      overflow: hidden;
+    }
+
+    .editorial-image {
+      width: 100%;
+      height: 100%;
+      min-height: 480px;
+      object-fit: cover;
+      transition: transform .8s ease;
+    }
+
+    .editorial-image-wrap:hover .editorial-image {
+      transform: scale(1.035);
+    }
+
+    .editorial-content {
+      padding: clamp(45px, 8vw, 105px);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .editorial-content .section-label {
+      color: rgba(255, 250, 240, .6);
+    }
+
+    .editorial-content h2 {
+      margin-top: 28px;
+      font-family: var(--serif);
+      font-size: clamp(40px, 5.5vw, 68px);
+      line-height: 1.08;
+      letter-spacing: -.04em;
+      font-weight: 500;
+    }
+
+    .editorial-content p {
+      max-width: 400px;
+      margin-top: 25px;
+      color: rgba(255, 250, 240, .7);
+      font-size: 13px;
+      line-height: 1.9;
+    }
+
+    .editorial-content a {
+      margin-top: 35px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(255, 250, 240, .6);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      transition: color .25s ease;
+    }
+
+    .editorial-content a:hover {
+      color: var(--papaya);
+    }
+
+    /* LATEST FINDS */
+
+    .latest-finds {
+      padding: clamp(85px, 11vw, 135px) var(--page-pad);
+      background: var(--cream);
+    }
+
+    .finds-heading {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 25px;
+      margin-bottom: 48px;
+    }
+
+    .finds-heading h2 {
+      margin-top: 15px;
+      font-family: var(--serif);
+      font-size: clamp(43px, 6vw, 72px);
+      line-height: 1;
+      letter-spacing: -.045em;
+      font-weight: 500;
+    }
+
+    .finds-heading p {
+      max-width: 260px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    .finds-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(14px, 2.5vw, 32px);
+    }
+
+    .find-card {
+      min-width: 0;
+    }
+
+    .find-image-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      overflow: hidden;
+      background: #e8dfd0;
+      touch-action: pan-y;
+      cursor: grab;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    .find-image-frame:active {
+      cursor: grabbing;
+    }
+
+    .find-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity .35s ease, transform .7s ease;
+      pointer-events: none;
+    }
+
+    .find-image.loaded {
+      opacity: 1;
+    }
+
+    .find-card:hover .find-image.loaded {
+      transform: scale(1.025);
+    }
+
+    .find-placeholder {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(15, 43, 34, .45);
+      font-size: 10px;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+
+    .find-placeholder.hidden {
+      display: none;
+    }
+
+    .find-card-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-top: 17px;
+    }
+
+    .find-card-info h3 {
+      font-family: var(--serif);
+      font-size: 23px;
+      font-weight: 500;
+    }
+
+    .find-card-info span {
+      color: var(--muted);
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .find-dots {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 22px;
+      margin-top: 12px;
+    }
+
+    .find-dots:empty {
+      display: none;
+    }
+
+    .find-dot {
+      width: 6px;
+      height: 6px;
+      padding: 0;
+      border: 0;
+      border-radius: 50%;
+      background: #d3cec3;
+      cursor: pointer;
+      transition: background .25s ease, transform .25s ease;
+    }
+
+    .find-dot.active {
+      background: var(--papaya);
+      transform: scale(1.25);
+    }
+
+    .find-dot:focus-visible {
+      outline: 2px solid var(--palm);
+      outline-offset: 4px;
+    }
+
+    .finds-status {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.7;
+    }
+
+    /* BRAND STATEMENT */
+
+    .statement {
+      padding: clamp(100px, 15vw, 190px) var(--page-pad);
+      background: var(--sand);
+      text-align: center;
+    }
+
+    .statement h2 {
+      max-width: 1000px;
+      margin: 25px auto 0;
+      font-family: var(--serif);
+      font-size: clamp(42px, 7.5vw, 95px);
+      line-height: 1.08;
+      letter-spacing: -.05em;
+      font-weight: 500;
+    }
+
+    .statement h2 em {
+      color: var(--papaya);
+    }
+
+    .statement p {
+      max-width: 440px;
+      margin: 28px auto 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.9;
+    }
+
+    /* FOOTER */
+
+    .site-footer {
+      padding: 70px var(--page-pad) 28px;
+      background: var(--palm-deep);
+      color: var(--cream);
+    }
+
+    .footer-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 40px;
+      padding-bottom: 65px;
+    }
+
+    .footer-brand {
+      max-width: 360px;
+    }
+
+    .footer-brand .brand-name {
+      font-size: 25px;
+    }
+
+    .footer-brand p {
+      max-width: 300px;
+      margin-top: 20px;
+      color: rgba(255, 250, 240, .6);
+      font-size: 12px;
+      line-height: 1.9;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px 35px;
+    }
+
+    .footer-links a {
+      color: rgba(255, 250, 240, .75);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      transition: color .25s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--papaya);
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 250, 240, .15);
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      color: rgba(255, 250, 240, .48);
+      font-size: 10px;
+    }
+
+    /* REVEAL ANIMATION */
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .75s ease, transform .75s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes heroImageIn {
+      from { transform: scale(1.045); opacity: .45; }
+      to { transform: scale(1); opacity: .75; }
+    }
+
+    @keyframes heroTextIn {
+      from { opacity: 0; transform: translateY(22px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 760px) {
+      .site-header {
+        height: 72px;
+      }
+
+      .site-header.scrolled {
+        height: 64px;
+      }
+
+      .brand img {
+        width: 34px;
+        height: 34px;
+      }
+
+      .brand-name {
+        font-size: 18px;
+      }
+
+      .main-nav {
+        gap: 17px;
+      }
+
+      .main-nav a,
+      .menu-toggle {
+        font-size: 10px;
+      }
+
+      .menu-toggle {
+        gap: 7px;
+      }
+
+      .menu-icon,
+      .menu-icon span {
+        width: 18px;
+      }
+
+      .hero {
+        min-height: 760px;
+        min-height: 92svh;
+        padding-bottom: 75px;
+      }
+
+      .hero h1 {
+        font-size: clamp(57px, 12vw, 88px);
+      }
+
+      .hero-description {
+        max-width: 340px;
+        font-size: 13px;
+      }
+
+      .hero-side-note {
+        display: none;
+      }
+
+      .intro {
+        grid-template-columns: 1fr;
+        gap: 27px;
+      }
+
+      .editorial {
+        grid-template-columns: 1fr;
+      }
+
+      .editorial-image-wrap,
+      .editorial-image {
+        min-height: 430px;
+        max-height: 600px;
+      }
+
+      .editorial-content {
+        padding: 65px var(--page-pad) 75px;
+      }
+
+      .finds-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        margin-bottom: 35px;
+      }
+
+      .finds-heading p {
+        max-width: 350px;
+      }
+
+      .finds-grid {
+        gap: 22px 13px;
+      }
+
+      .find-card-info {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+        padding-top: 12px;
+      }
+
+      .find-card-info h3 {
+        font-size: 19px;
+      }
+
+      .find-card-info span {
+        font-size: 8px;
+      }
+
+      .find-dots {
+        gap: 7px;
+      }
+
+      .find-dot {
+        width: 5px;
+        height: 5px;
+      }
+
+      .footer-top {
+        flex-direction: column;
+      }
+
+      .footer-links {
+        gap: 20px 25px;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .main-nav {
+        gap: 12px;
+      }
+
+      .main-nav a,
+      .menu-toggle {
+        font-size: 9px;
+        letter-spacing: .06em;
+      }
+
+      .brand {
+        gap: 6px;
+      }
+
+      .brand img {
+        width: 30px;
+        height: 30px;
+      }
+
+      .brand-name {
+        font-size: 16px;
+      }
+
+      .finds-grid {
+        gap: 18px 10px;
+      }
+
+      .find-card-info h3 {
+        font-size: 17px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header" id="siteHeader">
+    <a href="home.html" class="brand" aria-label="Tropic Gen home">
+      <img src="logo.png" alt="Tropic Gen logo">
+      <span class="brand-name"><span>Tropic</span> Gen</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="home.html">Home</a>
+      <a href="fashion.html">Fashion</a>
+      <a href="about.html">About</a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="menuOverlay"
+      >
+        <span>Menu</span>
+        <span class="menu-icon" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- HAMBURGER MENU -->
+  <div class="menu-overlay" id="menuOverlay" aria-hidden="true">
+    <nav class="menu-links" aria-label="Additional navigation">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms &amp; Conditions</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <img
+        class="hero-image"
+        src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=2200&q=85"
+        alt="Contemporary fashion editorial"
+        fetchpriority="high"
+      >
+
+      <div class="hero-content">
+        <div class="eyebrow">A different kind of fashion destination</div>
+
+        <h1>
+          Fashion for<br>
+          <em>Everyone.</em>
+        </h1>
+
+        <p class="hero-description">
+          Discover styles that feel like you. Explore fresh fashion,
+          everyday inspiration and finds that fit your budget.
+        </p>
+
+        <a class="hero-link" href="fashion.html">
+          Explore fashion <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <div class="hero-side-note">Style without limits — Tropic Gen</div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="intro reveal">
+      <div>
+        <div class="section-label">01 / The idea</div>
+      </div>
+
+      <div>
+        <h2>
+          Good style shouldn't come with a
+          <em>big price tag.</em>
+        </h2>
+
+        <p class="intro-copy">
+          We believe fashion should be expressive, accessible and
+          enjoyable. Tropic Gen brings together style inspiration
+          and affordable finds to help you discover your next look.
+        </p>
+      </div>
+    </section>
+
+    <!-- EDITORIAL FEATURE -->
+    <section class="editorial">
+      <div class="editorial-image-wrap">
+        <img
+          class="editorial-image"
+          src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1600&q=85"
+          alt="Fashion editorial street style"
+          loading="lazy"
+          decoding="async"
+        >
+      </div>
+
+      <div class="editorial-content reveal">
+        <div class="section-label">02 / Find your style</div>
+
+        <h2>
+          Your style.<br>
+          Your rules.
+        </h2>
+
+        <p>
+          From everyday essentials to statement pieces, explore
+          fashion that lets you express yourself without following
+          every rule.
+        </p>
+
+        <a href="fashion.html">Discover more ↗</a>
+      </div>
+    </section>
+
+    <!-- LATEST FINDS -->
+    <section class="latest-finds" id="latestFinds">
+      <div class="finds-heading reveal">
+        <div>
+          <div class="section-label">03 / Fresh discoveries</div>
+          <h2>Latest Finds.</h2>
+        </div>
+
+        <p>
+          A little inspiration for your next look.
+          Explore each collection by swiping through its images.
+        </p>
+      </div>
+
+      <div class="finds-grid" id="findsGrid">
+
+        <!-- Folder A -->
+        <article class="find-card reveal" data-folder="a">
+          <div class="find-image-frame" tabindex="0" role="group" aria-label="Folder A images. Swipe or use arrow keys to browse.">
+            <div class="find-placeholder">Loading collection</div>
+            <img class="find-image" alt="Latest fashion find from collection A" decoding="async">
+          </div>
+
+          <div class="find-card-info">
+            <h3>Find 01</h3>
+            <span>Collection A</span>
+          </div>
+
+          <div class="find-dots" aria-label="Image navigation"></div>
+        </article>
+
+        <!-- Folder B -->
+        <article class="find-card reveal" data-folder="b">
+          <div class="find-image-frame" tabindex="0" role="group" aria-label="Folder B images. Swipe or use arrow keys to browse.">
+            <div class="find-placeholder">Loading collection</div>
+            <img class="find-image" alt="Latest fashion find from collection B" decoding="async">
+          </div>
+
+          <div class="find-card-info">
+            <h3>Find 02</h3>
+            <span>Collection B</span>
+          </div>
+
+          <div class="find-dots" aria-label="Image navigation"></div>
+        </article>
+
+        <!-- Folder C -->
+        <article class="find-card reveal" data-folder="c">
+          <div class="find-image-frame" tabindex="0" role="group" aria-label="Folder C images. Swipe or use arrow keys to browse.">
+            <div class="find-placeholder">Loading collection</div>
+            <img class="find-image" alt="Latest fashion find from collection C" decoding="async">
+          </div>
+
+          <div class="find-card-info">
+            <h3>Find 03</h3>
+            <span>Collection C</span>
+          </div>
+
+          <div class="find-dots" aria-label="Image navigation"></div>
+        </article>
+
+      </div>
+
+      <p class="finds-status" id="findsStatus" aria-live="polite">
+        Loading the latest finds…
+      </p>
+    </section>
+
+    <!-- BRAND STATEMENT -->
+    <section class="statement reveal">
+      <div class="section-label">04 / Our point of view</div>
+
+      <h2>
+        Style is personal.<br>
+        Fashion is for <em>everyone.</em>
+      </h2>
+
+      <p>
+        Explore, experiment and find what makes you feel confident.
+        Your next favourite look could be just around the corner.
+      </p>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="home.html" class="brand">
+          <img src="logo.png" alt="Tropic Gen logo">
+          <span class="brand-name"><span>Tropic</span> Gen</span>
+        </a>
+
+        <p>
+          Affordable fashion. Everyday inspiration.
+          Discover a style that feels like you.
+        </p>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="home.html">Home</a>
+        <a href="fashion.html">Fashion</a>
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://www.instagram.com/tropic.neev/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="currentYear"></span> Tropic Gen. All rights reserved.</span>
+      <span>Made for everyone.</span>
+    </div>
+  </footer>
+
+  <script>
+    /* ==========================================
+       HEADER AND MENU
+    ========================================== */
+
+    const siteHeader = document.getElementById("siteHeader");
+    const menuToggle = document.getElementById("menuToggle");
+    const menuOverlay = document.getElementById("menuOverlay");
+
+    function updateHeader() {
+      siteHeader.classList.toggle("scrolled", window.scrollY > 35);
+    }
+
+    updateHeader();
+    window.addEventListener("scroll", updateHeader, { passive: true });
+
+    function closeMenu() {
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Open menu");
+      menuOverlay.classList.remove("open");
+      menuOverlay.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("menu-open");
+    }
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+
+      if (isOpen) {
+        closeMenu();
+      } else {
+        menuToggle.setAttribute("aria-expanded", "true");
+        menuToggle.setAttribute("aria-label", "Close menu");
+        menuOverlay.classList.add("open");
+        menuOverlay.setAttribute("aria-hidden", "false");
+        document.body.classList.add("menu-open");
+      }
+    });
+
+    menuOverlay.addEventListener("click", (event) => {
+      if (event.target === menuOverlay) {
+        closeMenu();
+      }
+    });
+
+    menuOverlay.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeMenu();
+    });
+
+    document.getElementById("currentYear").textContent =
+      new Date().getFullYear();
+
+
+    /* ==========================================
+       SCROLL REVEAL
+    ========================================== */
+
+    const revealElements = document.querySelectorAll(".reveal");
+
+    if ("IntersectionObserver" in window) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.12
+      });
+
+      revealElements.forEach(element => revealObserver.observe(element));
+    } else {
+      revealElements.forEach(element => element.classList.add("visible"));
+    }
+
+
+    /* ==========================================
+       LATEST FINDS — AUTOMATIC FOLDER DISCOVERY
+
+       Repository:
+       prakanshhayarana/Tropic-gen.com
+
+       Folders:
+       a/
+       b/
+       c/
+
+       Images:
+       1.jpg
+       2.jpg
+       3.jpg
+       ...
+       n.jpg
+
+       The GitHub API reads the public repository tree.
+       No manually maintained image list is needed.
+    ========================================== */
+
+    const GITHUB_OWNER = "prakanshhayarana";
+    const GITHUB_REPO = "Tropic-gen.com";
+
+    const POST_FOLDERS = ["a", "b", "c"];
+
+    const IMAGE_EXTENSIONS = /\.(jpe?g|png|webp|avif)$/i;
+
+    const findsGrid = document.getElementById("findsGrid");
+    const findsStatus = document.getElementById("findsStatus");
+
+    const postCards = new Map();
+
+    document.querySelectorAll(".find-card").forEach(card => {
+      postCards.set(card.dataset.folder, {
+        card,
+        frame: card.querySelector(".find-image-frame"),
+        image: card.querySelector(".find-image"),
+        placeholder: card.querySelector(".find-placeholder"),
+        dots: card.querySelector(".find-dots"),
+        images: [],
+        currentIndex: 0,
+        loadedImages: new Set(),
+        loadPromises: new Map(),
+        interactionStarted: false,
+        pointerStartX: null,
+        pointerStartY: null,
+        pointerMoved: false
+      });
+    });
+
+
+    /* Numeric sorting:
+       1.jpg, 2.jpg, 3.jpg ... 10.jpg
+       rather than alphabetical sorting.
+    */
+
+    function numericImageSort(fileA, fileB) {
+      const numberA = parseInt(fileA.match(/^\d+/)[0], 10);
+      const numberB = parseInt(fileB.match(/^\d+/)[0], 10);
+
+      return numberA - numberB;
+    }
+
+
+    /* Fetch the public repository's default branch,
+       then fetch its complete file tree.
+    */
+
+    async function discoverPostImages() {
+      const repoResponse = await fetch(
+        `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}`,
+        {
+          headers: {
+            "Accept": "application/vnd.github+json"
+          }
+        }
+      );
+
+      if (!repoResponse.ok) {
+        throw new Error("Could not access the GitHub repository.");
+      }
+
+      const repoData = await repoResponse.json();
+      const branch = repoData.default_branch;
+
+      const treeResponse = await fetch(
+        `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/git/trees/${encodeURIComponent(branch)}?recursive=1`,
+        {
+          headers: {
+            "Accept": "application/vnd.github+json"
+          }
+        }
+      );
+
+      if (!treeResponse.ok) {
+        throw new Error("Could not read the repository file list.");
+      }
+
+      const treeData = await treeResponse.json();
+
+      if (treeData.truncated) {
+        throw new Error("The repository file listing was incomplete.");
+      }
+
+      const allPaths = treeData.tree
+        .filter(item => item.type === "blob")
+        .map(item => item.path);
+
+      POST_FOLDERS.forEach(folder => {
+        const folderPrefix = `${folder}/`;
+
+        const files = allPaths
+          .filter(path => {
+            if (!path.startsWith(folderPrefix)) return false;
+
+            const filename = path.slice(folderPrefix.length);
+
+            // Only direct files inside the post folder.
+            if (filename.includes("/")) return false;
+
+            // Only numbered image files such as 1.jpg, 2.jpg, 3.jpg.
+            return /^\d+\.(jpe?g|png|webp|avif)$/i.test(filename);
+          })
+          .map(path => path.slice(folderPrefix.length))
+          .sort(numericImageSort);
+
+        const post = postCards.get(folder);
+
+        post.images = files.map(filename => {
+          return `${folder}/${encodeURIComponent(filename)}`;
+        });
+
+        createDots(post);
+      });
+    }
+
+
+    /* ==========================================
+       IMAGE LOADING
+    ========================================== */
+
+    /*
+      Each image is loaded only once.
+
+      A shared promise cache prevents duplicate downloads
+      when background loading and user interaction overlap.
+    */
+
+    function loadImage(post, index) {
+      if (index < 0 || index >= post.images.length) {
+        return Promise.resolve(false);
+      }
+
+      if (post.loadedImages.has(index)) {
+        return Promise.resolve(true);
+      }
+
+      if (post.loadPromises.has(index)) {
+        return post.loadPromises.get(index);
+      }
+
+      const imageUrl = post.images[index];
+
+      const promise = new Promise(resolve => {
+        const loader = new Image();
+
+        loader.decoding = "async";
+
+        loader.onload = async () => {
+          try {
+            if (loader.decode) await loader.decode();
+          } catch (error) {
+            // The image is already loaded; continue normally.
+          }
+
+          post.loadedImages.add(index);
+          resolve(true);
+        };
+
+        loader.onerror = () => {
+          post.loadPromises.delete(index);
+          resolve(false);
+        };
+
+        loader.src = imageUrl;
+      });
+
+      post.loadPromises.set(index, promise);
+
+      return promise;
+    }
+
+
+    /*
+      Display an image after it is ready.
+
+      The image is never replaced with an unloaded image,
+      which prevents blank frames during swiping.
+    */
+
+    async function showImage(post, index) {
+      if (index < 0 || index >= post.images.length) return;
+
+      const loaded = await loadImage(post, index);
+
+      if (!loaded) return;
+
+      // Ignore an old request if the user has already moved on.
+      if (post.currentIndex !== index) return;
+
+      post.image.src = post.images[index];
+      post.image.classList.add("loaded");
+      post.placeholder.classList.add("hidden");
+
+      post.image.alt =
+        `Fashion image ${index + 1} of ${post.images.length}`;
+
+      updateDots(post);
+    }
+
+
+    /* Load every remaining image in one interacted-with folder. */
+
+    async function loadEntireFolder(post) {
+      post.interactionStarted = true;
+
+      const tasks = post.images.map((_, index) => {
+        return loadImage(post, index);
+      });
+
+      await Promise.all(tasks);
+    }
+
+
+    /* ==========================================
+       DOT NAVIGATION
+    ========================================== */
+
+    function createDots(post) {
+      post.dots.innerHTML = "";
+
+      const total = post.images.length;
+
+      if (total <= 1) return;
+
+      // For 2 or 3 images, show one dot per image.
+      // For more than 3, show first, middle and last.
+      const dotCount = total <= 3 ? total : 3;
+
+      for (let dotIndex = 0; dotIndex < dotCount; dotIndex++) {
+        const button = document.createElement("button");
+
+        button.type = "button";
+        button.className = "find-dot";
+        button.setAttribute("aria-label", `Show image ${dotIndex + 1}`);
+
+        button.addEventListener("click", async () => {
+          const targetIndex = getIndexForDot(post, dotIndex);
+
+          post.currentIndex = targetIndex;
+          updateDots(post);
+
+          // Prioritise this folder as soon as the user interacts.
+          loadEntireFolder(post);
+
+          await showImage(post, targetIndex);
+        });
+
+        post.dots.appendChild(button);
+      }
+
+      updateDots(post);
+    }
+
+
+    function getIndexForDot(post, dotIndex) {
+      const total = post.images.length;
+
+      if (total <= 3) return dotIndex;
+
+      if (dotIndex === 0) return 0;
+
+      if (dotIndex === 1) return Math.floor((total - 1) / 2);
+
+      return total - 1;
+    }
+
+
+    function getDotForIndex(post, imageIndex) {
+      const total = post.images.length;
+
+      if (total <= 3) return imageIndex;
+
+      if (imageIndex === 0) return 0;
+
+      if (imageIndex === total - 1) return 2;
+
+      return 1;
+    }
+
+
+    function updateDots(post) {
+      const activeDot = getDotForIndex(post, post.currentIndex);
+
+      [...post.dots.children].forEach((dot, index) => {
+        const active = index === activeDot;
+
+        dot.classList.toggle("active", active);
+        dot.setAttribute("aria-current", active ? "true" : "false");
+      });
+    }
+
+
+    /* ==========================================
+       SWIPE NAVIGATION
+    ========================================== */
+
+    function movePost(post, direction) {
+      if (post.images.length <= 1) return;
+
+      const nextIndex =
+        (post.currentIndex + direction + post.images.length) %
+        post.images.length;
+
+      post.currentIndex = nextIndex;
+
+      updateDots(post);
+
+      // Load this post's remaining images immediately.
+      loadEntireFolder(post);
+
+      showImage(post, nextIndex);
+    }
+
+
+    postCards.forEach(post => {
+      const frame = post.frame;
+
+      frame.addEventListener("pointerdown", event => {
+        if (event.pointerType === "mouse" && event.button !== 0) return;
+
+        post.pointerStartX = event.clientX;
+        post.pointerStartY = event.clientY;
+        post.pointerMoved = false;
+
+        // Prioritise this folder on first interaction.
+        loadEntireFolder(post);
+      });
+
+      frame.addEventListener("pointerup", event => {
+        if (post.pointerStartX === null) return;
+
+        const deltaX = event.clientX - post.pointerStartX;
+        const deltaY = event.clientY - post.pointerStartY;
+
+        post.pointerStartX = null;
+        post.pointerStartY = null;
+
+        if (
+          Math.abs(deltaX) > 35 &&
+          Math.abs(deltaX) > Math.abs(deltaY) * 1.15
+        ) {
+          post.pointerMoved = true;
+
+          if (deltaX < 0) {
+            movePost(post, 1);
+          } else {
+            movePost(post, -1);
+          }
+        }
+      });
+
+      frame.addEventListener("pointercancel", () => {
+        post.pointerStartX = null;
+        post.pointerStartY = null;
+      });
+
+      frame.addEventListener("keydown", event => {
+        if (event.key === "ArrowRight") {
+          event.preventDefault();
+          movePost(post, 1);
+        }
+
+        if (event.key === "ArrowLeft") {
+          event.preventDefault();
+          movePost(post, -1);
+        }
+      });
+
+      // Also prioritise the folder when the card receives focus.
+      frame.addEventListener("focus", () => {
+        loadEntireFolder(post);
+      });
+    });
+
+
+    /* ==========================================
+       PROGRESSIVE LOADING
+
+       Stage 1: Image 1 from folders A, B and C.
+       Stage 2: Image 2 from folders A, B and C.
+       Stage 3: Image 3 from folders A, B and C.
+
+       If the user interacts with a post at any point,
+       all images in that folder are prioritised.
+    ========================================== */
+
+    async function loadFirstImages() {
+      const posts = [...postCards.values()];
+
+      await Promise.all(posts.map(async post => {
+        if (post.images.length === 0) {
+          post.placeholder.textContent = "No images found";
+          return;
+        }
+
+        post.currentIndex = 0;
+        await showImage(post, 0);
+      }));
+    }
+
+
+    async function loadSecondImages() {
+      const posts = [...postCards.values()];
+
+      await Promise.all(posts.map(async post => {
+        if (post.images.length > 1) {
+          await loadImage(post, 1);
+        }
+      }));
+    }
+
+
+    async function loadThirdImages() {
+      const posts = [...postCards.values()];
+
+      await Promise.all(posts.map(async post => {
+        if (post.images.length > 2) {
+          await loadImage(post, 2);
+        }
+      }));
+    }
+
+
+    async function initialiseLatestFinds() {
+      try {
+        findsStatus.textContent = "Finding your latest collections…";
+
+        await discoverPostImages();
+
+        const totalImages = [...postCards.values()]
+          .reduce((sum, post) => sum + post.images.length, 0);
+
+        if (totalImages === 0) {
+          findsStatus.textContent =
+            "No numbered images were found in folders a, b and c.";
+
+          return;
+        }
+
+        // Stage 1: First image in every folder.
+        await loadFirstImages();
+
+        findsStatus.textContent = "Your latest finds are ready.";
+
+        // Stage 2: Second image in every folder.
+        await loadSecondImages();
+
+        // Stage 3: Third image in every folder.
+        await loadThirdImages();
+
+        findsStatus.textContent = "Explore each collection by swiping.";
+
+      } catch (error) {
+        console.error("Latest Finds error:", error);
+
+        findsStatus.textContent =
+          "We couldn't load the latest finds. Please try again later.";
+      }
+    }
+
+    initialiseLatestFinds();
+
+  </script>
+
+</body>
+</html>

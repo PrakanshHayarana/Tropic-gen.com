@@ -4,44 +4,35 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Tropic Gen | Affordable Fashion, Trendy Clothing & Style Picks</title>
+  <title>Tropic Gen | Affordable Fashion, Trendy Clothing &amp; Style Picks</title>
 
   <meta name="description" content="Tropic Gen curates trendy, affordable fashion picks through social media and online shopping. Fashion for everyone.">
-
   <meta name="keywords" content="Tropic Gen, Tropic fashion, affordable fashion, trendy clothing, budget fashion, fashion e-commerce">
-
   <meta name="author" content="Tropic Gen">
   <meta name="theme-color" content="#0f2b22">
 
   <link rel="canonical" href="https://prakanshhayarana.github.io/Tropic-gen.com/home.html">
-
   <link rel="icon" type="image/png" href="logo.png">
 
-  <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Tropic Gen | Affordable Fashion & Everyday Style">
+  <meta property="og:title" content="Tropic Gen | Affordable Fashion &amp; Everyday Style">
   <meta property="og:description" content="Discover your next look with Tropic Gen. Fashion inspiration and affordable style picks.">
   <meta property="og:url" content="https://prakanshhayarana.github.io/Tropic-gen.com/home.html">
   <meta property="og:image" content="https://prakanshhayarana.github.io/Tropic-gen.com/assets/home-hero.png">
 
-  <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Tropic Gen | Affordable Fashion">
   <meta name="twitter:description" content="Discover your next look with Tropic Gen.">
   <meta name="twitter:image" content="https://prakanshhayarana.github.io/Tropic-gen.com/assets/home-hero.png">
 
-  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
 
-  <!-- Main stylesheet -->
   <link rel="stylesheet" href="style.css">
 
   <style>
-    /* Homepage-specific styles */
-
     body.menu-open {
       overflow: hidden;
     }
@@ -51,7 +42,7 @@
     }
 
     .hero-artwork {
-      z-index: -1;
+      z-index: 0;
     }
 
     .find-card {
@@ -120,6 +111,11 @@
       color: var(--muted);
     }
 
+    .cookie-banner p a {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
     .cookie-actions {
       display: flex;
       flex-wrap: wrap;
@@ -153,7 +149,6 @@
     }
   </style>
 
-  <!-- Organization information -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -162,7 +157,7 @@
     "url": "https://prakanshhayarana.github.io/Tropic-gen.com/",
     "logo": "https://prakanshhayarana.github.io/Tropic-gen.com/logo.png",
     "sameAs": [
-      "https://www.instagram.com/tropic.neev/"
+      "https://www.instagram.com/tropic.gen/"
     ]
   }
   </script>
@@ -170,981 +165,726 @@
 
 <body>
 
-  <!-- ==================================
-       HEADER
-  =================================== -->
+<header class="site-header" id="siteHeader">
 
-  <header class="site-header" id="siteHeader">
+  <a href="home.html" class="brand" aria-label="Tropic Gen Home">
+    <img src="logo.png" alt="Tropic Gen logo">
+    <span>Tropic Gen</span>
+  </a>
 
-    <a href="home.html" class="brand" aria-label="Tropic Gen Home">
-      <img src="logo.png" alt="Tropic Gen logo">
-      <span>Tropic Gen</span>
-    </a>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="home.html">Home</a>
+    <a href="fashion.html">Fashion</a>
+    <a href="about.html">About</a>
 
-    <nav class="main-nav" aria-label="Main navigation">
-
-      <a href="home.html">Home</a>
-
-      <a href="fashion.html">Fashion</a>
-
-      <a href="about.html">About</a>
-
-      <button
-        class="menu-toggle"
-        id="menuToggle"
-        type="button"
-        aria-label="Open navigation menu"
-        aria-expanded="false"
-        aria-controls="menuOverlay"
-      >
-        <span>Menu</span>
-
-        <span class="menu-icon" aria-hidden="true">
-          <span></span>
-          <span></span>
-        </span>
-      </button>
-
-    </nav>
-
-  </header>
-
-
-  <!-- ==================================
-       MENU OVERLAY
-  =================================== -->
-
-  <div class="menu-overlay" id="menuOverlay">
-
-    <nav class="menu-links" aria-label="Additional navigation">
-
-      <a href="privacy.html">Privacy Policy</a>
-
-      <a href="terms.html">Terms &amp; Conditions</a>
-
-      <a href="contact.html">Contact</a>
-
-    </nav>
-
-  </div>
-
-
-  <main>
-
-    <!-- ==================================
-         HERO SECTION
-    =================================== -->
-
-    <section class="hero">
-
-      <img
-        class="hero-artwork"
-        src="assets/home-hero.png"
-        alt="Tropic Gen fashion campaign featuring models"
-        fetchpriority="high"
-      >
-
-      <div class="hero-content">
-
-        <span class="eyebrow">THE TROPIC GEN EDIT</span>
-
-        <h1>
-          Find Your<br>
-          Own Style.
-        </h1>
-
-        <p class="hero-description">
-          Discover everyday fashion, fresh inspiration
-          and affordable finds made for your style.
-        </p>
-
-        <a href="fashion.html" class="hero-link">
-          Explore Fashion <span aria-hidden="true">↗</span>
-        </a>
-
-      </div>
-
-      <span class="hero-side-note">
-        STYLE · EVERYDAY · EXPRESSION
+    <button
+      class="menu-toggle"
+      id="menuToggle"
+      type="button"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="menuOverlay"
+    >
+      <span>Menu</span>
+      <span class="menu-icon" aria-hidden="true">
+        <span></span>
+        <span></span>
       </span>
+    </button>
+  </nav>
 
-    </section>
+</header>
 
+<div class="menu-overlay" id="menuOverlay">
+  <nav class="menu-links" aria-label="Additional navigation">
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms &amp; Conditions</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</div>
 
-    <!-- ==================================
-         INTRODUCTION
-    =================================== -->
+<main>
 
-    <section class="intro reveal">
+  <!-- HERO -->
 
-      <span class="eyebrow">WELCOME TO TROPIC GEN</span>
+  <section class="hero">
 
-      <h2>
-        Style should feel like
-        <em>you.</em>
-      </h2>
+    <img
+      class="hero-artwork"
+      src="assets/home-hero.png"
+      alt="Tropic Gen fashion campaign featuring models"
+      fetchpriority="high"
+    >
 
-      <p>
-        Fashion is more than what you wear.
-        It's how you express yourself every day.
-        Discover pieces and ideas that make your
-        personal style your own.
-      </p>
+    <div class="hero-content">
 
-    </section>
+      <span class="eyebrow">THE TROPIC GEN EDIT</span>
 
+      <h1>
+        Find Your<br>
+        Own Style.
+      </h1>
 
-    <!-- ==================================
-         EDITORIAL SECTION
-    =================================== -->
-
-    <section class="editorial reveal">
-
-      <span class="eyebrow">A NEW WAY TO DISCOVER</span>
-
-      <h2>
-        Everyday looks.<br>
-        A little more character.
-      </h2>
-
-      <p>
-        From relaxed casuals to pieces that elevate
-        your everyday wardrobe, find inspiration
-        for the way you want to dress.
+      <p class="hero-description">
+        Discover everyday fashion, fresh inspiration
+        and affordable finds made for your style.
       </p>
 
       <a href="fashion.html" class="hero-link">
-        Discover Your Style <span aria-hidden="true">↗</span>
+        Explore Fashion <span aria-hidden="true">↗</span>
       </a>
 
-    </section>
+    </div>
 
+    <span class="hero-side-note">
+      STYLE · EVERYDAY · EXPRESSION
+    </span>
 
-    <!-- ==================================
-         LATEST FINDS
-    =================================== -->
+  </section>
 
-    <section class="latest-finds" id="latestFinds">
+  <!-- INTRODUCTION -->
 
-      <div class="finds-heading reveal">
+  <section class="intro reveal">
 
-        <div>
-          <span class="eyebrow">CURATED FOR YOU</span>
-          <h2>Latest Finds.</h2>
-        </div>
+    <span class="eyebrow">WELCOME TO TROPIC GEN</span>
 
-      </div>
+    <h2>
+      Style should feel like
+      <em>you.</em>
+    </h2>
 
+    <p>
+      Fashion is more than what you wear.
+      It's how you express yourself every day.
+      Discover pieces and ideas that make your
+      personal style your own.
+    </p>
 
-      <div class="finds-grid" id="findsGrid">
+  </section>
 
-        <!-- Folder A -->
+  <!-- EDITORIAL -->
 
-        <article class="find-card" data-folder="a">
+  <section class="editorial reveal">
 
-          <div class="find-image-frame">
+    <span class="eyebrow">A NEW WAY TO DISCOVER</span>
 
-            <img
-              class="find-image"
-              src=""
-              alt="Latest fashion find from collection A"
-              loading="lazy"
-              draggable="false"
-            >
+    <h2>
+      Everyday looks.<br>
+      A little more character.
+    </h2>
 
-            <div class="find-placeholder">
-              Loading finds...
-            </div>
+    <p>
+      From relaxed casuals to pieces that elevate
+      your everyday wardrobe, find inspiration
+      for the way you want to dress.
+    </p>
 
-          </div>
-
-          <div class="find-card-info">
-
-            <h3>Folder A</h3>
-
-            <div class="find-dots" aria-label="Image navigation"></div>
-
-          </div>
-
-          <div class="find-card-status" aria-live="polite"></div>
-
-        </article>
-
-
-        <!-- Folder B -->
-
-        <article class="find-card" data-folder="b">
-
-          <div class="find-image-frame">
-
-            <img
-              class="find-image"
-              src=""
-              alt="Latest fashion find from collection B"
-              loading="lazy"
-              draggable="false"
-            >
-
-            <div class="find-placeholder">
-              Loading finds...
-            </div>
-
-          </div>
-
-          <div class="find-card-info">
-
-            <h3>Folder B</h3>
-
-            <div class="find-dots" aria-label="Image navigation"></div>
-
-          </div>
-
-          <div class="find-card-status" aria-live="polite"></div>
-
-        </article>
-
-
-        <!-- Folder C -->
-
-        <article class="find-card" data-folder="c">
-
-          <div class="find-image-frame">
-
-            <img
-              class="find-image"
-              src=""
-              alt="Latest fashion find from collection C"
-              loading="lazy"
-              draggable="false"
-            >
-
-            <div class="find-placeholder">
-              Loading finds...
-            </div>
-
-          </div>
-
-          <div class="find-card-info">
-
-            <h3>Folder C</h3>
-
-            <div class="find-dots" aria-label="Image navigation"></div>
-
-          </div>
-
-          <div class="find-card-status" aria-live="polite"></div>
-
-        </article>
-
-      </div>
-
-      <p class="finds-status" id="findsStatus" aria-live="polite">
-        Discover the latest additions to Tropic Gen.
-      </p>
-
-    </section>
-
-
-    <!-- ==================================
-         BRAND STATEMENT
-    =================================== -->
-
-    <section class="statement reveal">
-
-      <span class="eyebrow">YOUR STYLE. YOUR STORY.</span>
-
-      <h2>
-        Wear what<br>
-        feels like you.
-      </h2>
-
-      <p>
-        Explore, experiment and make everyday
-        fashion your own.
-      </p>
-
-    </section>
-
-  </main>
-
-
-  <!-- ==================================
-       FOOTER
-  =================================== -->
-
-  <footer class="site-footer">
-
-    <a href="home.html" class="brand">
-
-      <img src="logo.png" alt="Tropic Gen logo">
-
-      <span>Tropic Gen</span>
-
+    <a href="fashion.html" class="hero-link">
+      Discover Your Style <span aria-hidden="true">↗</span>
     </a>
 
-    <p>
-      Fashion for everyone. Style for every day.
-    </p>
+  </section>
 
-    <p>
-      Follow us on Instagram:
-      <a
-        href="https://www.instagram.com/tropic.neev/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        @tropic.neev
-      </a>
-    </p>
+  <!-- LATEST FINDS -->
 
-    <div class="footer-bottom">
+  <section class="latest-finds" id="latestFinds">
 
-      <span>
-        © <span data-current-year></span> Tropic Gen.
-        All rights reserved.
-      </span>
+    <div class="finds-heading reveal">
+      <div>
+        <span class="eyebrow">CURATED FOR YOU</span>
+        <h2>Latest Finds.</h2>
+      </div>
+    </div>
 
-      <a href="privacy.html">Privacy Policy</a>
+    <div class="finds-grid" id="findsGrid">
 
-      <a href="terms.html">Terms &amp; Conditions</a>
+      <article class="find-card" data-folder="a">
+        <div class="find-image-frame">
+          <img
+            class="find-image"
+            src=""
+            alt="Latest fashion find from collection A"
+            loading="lazy"
+            draggable="false"
+          >
+          <div class="find-placeholder">Loading finds...</div>
+        </div>
+        <div class="find-card-info">
+          <h3>Folder A</h3>
+          <div class="find-dots" aria-label="Image navigation"></div>
+        </div>
+        <div class="find-card-status" aria-live="polite"></div>
+      </article>
 
-      <a href="contact.html">Contact</a>
+      <article class="find-card" data-folder="b">
+        <div class="find-image-frame">
+          <img
+            class="find-image"
+            src=""
+            alt="Latest fashion find from collection B"
+            loading="lazy"
+            draggable="false"
+          >
+          <div class="find-placeholder">Loading finds...</div>
+        </div>
+        <div class="find-card-info">
+          <h3>Folder B</h3>
+          <div class="find-dots" aria-label="Image navigation"></div>
+        </div>
+        <div class="find-card-status" aria-live="polite"></div>
+      </article>
 
-      <button
-        type="button"
-        id="cookieSettings"
-        style="background:none;border:0;color:inherit;font:inherit;cursor:pointer"
-      >
-        Cookie settings
-      </button>
+      <article class="find-card" data-folder="c">
+        <div class="find-image-frame">
+          <img
+            class="find-image"
+            src=""
+            alt="Latest fashion find from collection C"
+            loading="lazy"
+            draggable="false"
+          >
+          <div class="find-placeholder">Loading finds...</div>
+        </div>
+        <div class="find-card-info">
+          <h3>Folder C</h3>
+          <div class="find-dots" aria-label="Image navigation"></div>
+        </div>
+        <div class="find-card-status" aria-live="polite"></div>
+      </article>
 
     </div>
 
-  </footer>
-
-
-  <!-- ==================================
-       COOKIE CONSENT
-  =================================== -->
-
-  <div
-    class="cookie-banner"
-    id="cookieBanner"
-    role="dialog"
-    aria-label="Cookie preferences"
-    aria-hidden="true"
-    hidden
-  >
-
-    <h2>Your privacy matters.</h2>
-
-    <p>
-      Tropic Gen uses essential browser storage to
-      remember your preferences. Optional analytics
-      will only run with your permission.
-      Read our <a href="privacy.html">Privacy Policy</a>.
+    <p class="finds-status" id="findsStatus" aria-live="polite">
+      Discover the latest additions to Tropic Gen.
     </p>
 
-    <div class="cookie-actions">
+  </section>
 
-      <button type="button" id="cookieEssential">
-        Essential only
-      </button>
+  <!-- BRAND STATEMENT -->
 
-      <button type="button" class="cookie-accept" id="cookieAccept">
-        Accept all
-      </button>
+  <section class="statement reveal">
 
-    </div>
+    <span class="eyebrow">YOUR STYLE. YOUR STORY.</span>
+
+    <h2>
+      Wear what<br>
+      feels like you.
+    </h2>
+
+    <p>
+      Explore, experiment and make everyday
+      fashion your own.
+    </p>
+
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+  <a href="home.html" class="brand">
+    <img src="logo.png" alt="Tropic Gen logo">
+    <span>Tropic Gen</span>
+  </a>
+
+  <p>Fashion for everyone. Style for every day.</p>
+
+  <p>
+    Follow us on Instagram:
+    <a
+      href="https://www.instagram.com/tropic.gen/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >@tropic.gen</a>
+  </p>
+
+  <div class="footer-bottom">
+
+    <span>
+      © <span data-current-year></span> Tropic Gen.
+      All rights reserved.
+    </span>
+
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms &amp; Conditions</a>
+    <a href="contact.html">Contact</a>
+
+    <button
+      type="button"
+      id="cookieSettings"
+      style="background:none;border:0;color:inherit;font:inherit;cursor:pointer"
+    >
+      Cookie settings
+    </button>
 
   </div>
 
+</footer>
 
-  <!-- ==================================
-       LATEST FINDS LOGIC
-  =================================== -->
+<!-- COOKIE CONSENT -->
 
-  <script>
+<div
+  class="cookie-banner"
+  id="cookieBanner"
+  role="dialog"
+  aria-label="Cookie preferences"
+  aria-hidden="true"
+  hidden
+>
 
-  (() => {
+  <h2>Your privacy matters.</h2>
 
-    const OWNER = "prakanshhayarana";
-    const REPO = "Tropic-gen.com";
-    const BRANCH = "main";
+  <p>
+    Tropic Gen uses essential browser storage to
+    remember your preferences. Optional analytics
+    will only run with your permission.
+    Read our <a href="privacy.html">Privacy Policy</a>.
+  </p>
 
-    const BASE = "assets/finds/";
+  <div class="cookie-actions">
+    <button type="button" id="cookieEssential">
+      Essential only
+    </button>
 
-    const FOLDERS = ["a", "b", "c"];
+    <button type="button" class="cookie-accept" id="cookieAccept">
+      Accept all
+    </button>
+  </div>
 
-    const grid = document.getElementById("findsGrid");
-    const status = document.getElementById("findsStatus");
+</div>
 
-    if (!grid) return;
+<!-- LATEST FINDS LOGIC -->
 
-    const cards = {};
+<script>
+(() => {
 
-    const collections = {
-      a: [],
-      b: [],
-      c: []
+  const OWNER = "prakanshhayarana";
+  const REPO = "Tropic-gen.com";
+  const BRANCH = "main";
+  const BASE = "assets/finds/";
+  const FOLDERS = ["a", "b", "c"];
+
+  const grid = document.getElementById("findsGrid");
+  const status = document.getElementById("findsStatus");
+
+  if (!grid) return;
+
+  const cards = {};
+  const collections = { a: [], b: [], c: [] };
+  const loaded = { a: new Set(), b: new Set(), c: new Set() };
+  const active = { a: 0, b: 0, c: 0 };
+
+  let imageFiles = {};
+
+  FOLDERS.forEach(folder => {
+    const card = grid.querySelector(`[data-folder="${folder}"]`);
+    if (!card) return;
+
+    cards[folder] = {
+      card,
+      image: card.querySelector(".find-image"),
+      placeholder: card.querySelector(".find-placeholder"),
+      dots: card.querySelector(".find-dots"),
+      info: card.querySelector(".find-card-status"),
+      frame: card.querySelector(".find-image-frame")
     };
+  });
 
-    const loaded = {
-      a: new Set(),
-      b: new Set(),
-      c: new Set()
-    };
+  async function discoverImages() {
 
-    const active = {
-      a: 0,
-      b: 0,
-      c: 0
-    };
+    const url =
+      `https://api.github.com/repos/${OWNER}/${REPO}/git/trees/${BRANCH}?recursive=1`;
 
-    let imageFiles = {};
-    let loadingPromise = null;
+    const response = await fetch(url, {
+      headers: {
+        "Accept": "application/vnd.github+json"
+      }
+    });
 
+    if (!response.ok) {
+      throw new Error("Could not retrieve image list.");
+    }
 
-    // Get card elements.
+    const data = await response.json();
+
+    if (data.truncated) {
+      throw new Error("Repository image list is incomplete.");
+    }
 
     FOLDERS.forEach(folder => {
 
-      const card = grid.querySelector(
-        `[data-folder="${folder}"]`
-      );
+      const prefix = `${BASE}${folder}/`;
 
-      if (!card) return;
+      imageFiles[folder] = data.tree
+        .filter(file => {
+          if (file.type !== "blob") return false;
+          if (!file.path.startsWith(prefix)) return false;
 
-      cards[folder] = {
-        card,
-        image: card.querySelector(".find-image"),
-        placeholder: card.querySelector(".find-placeholder"),
-        dots: card.querySelector(".find-dots"),
-        info: card.querySelector(".find-card-status"),
-        frame: card.querySelector(".find-image-frame")
-      };
+          const filename = file.path.slice(prefix.length);
+          return /^\d+\.png$/i.test(filename);
+        })
+        .map(file => {
+          const filename = file.path.split("/").pop();
+
+          return {
+            number: Number(filename.replace(/\.png$/i, "")),
+            path: file.path
+          };
+        })
+        .sort((x, y) => x.number - y.number);
 
     });
+  }
 
+  function imageURL(path) {
+    return `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/${path}`;
+  }
 
-    // Discover all numbered PNG images through GitHub API.
+  function renderDots(folder) {
 
-    async function discoverImages() {
+    const item = cards[folder];
+    const total = collections[folder].length;
 
-      const url =
-        `https://api.github.com/repos/${OWNER}/${REPO}/git/trees/${BRANCH}?recursive=1`;
+    item.dots.innerHTML = "";
 
-      const response = await fetch(url, {
-        headers: {
-          "Accept": "application/vnd.github+json"
+    if (total <= 1) return;
+
+    const count = total <= 3 ? total : 3;
+
+    for (let i = 0; i < count; i++) {
+
+      const dot = document.createElement("button");
+
+      dot.type = "button";
+      dot.className = "find-dot";
+      dot.setAttribute("aria-label", `Show image ${i + 1}`);
+
+      dot.addEventListener("click", event => {
+
+        event.stopPropagation();
+
+        let index = i;
+
+        if (total > 3) {
+          if (i === 0) index = 0;
+          else if (i === 2) index = total - 1;
+          else index = Math.min(
+            Math.max(active[folder], 1),
+            total - 2
+          );
         }
+
+        showImage(folder, index, true);
+
       });
 
-      if (!response.ok) {
-        throw new Error("Could not retrieve image list.");
+      item.dots.appendChild(dot);
+    }
+
+    updateDots(folder);
+  }
+
+  function updateDots(folder) {
+
+    const item = cards[folder];
+    if (!item) return;
+
+    const total = collections[folder].length;
+    const dots = [...item.dots.children];
+
+    dots.forEach((dot, index) => {
+
+      let isActive = false;
+
+      if (total <= 3) {
+        isActive = index === active[folder];
+      } else {
+        isActive =
+          (index === 0 && active[folder] === 0) ||
+          (index === 2 && active[folder] === total - 1) ||
+          (index === 1 && active[folder] > 0 &&
+            active[folder] < total - 1);
       }
 
-      const data = await response.json();
+      dot.classList.toggle("active", isActive);
+    });
+  }
 
-      if (data.truncated) {
-        throw new Error("Repository image list is incomplete.");
+  function loadImage(folder, index) {
+
+    if (loaded[folder].has(index)) {
+      return Promise.resolve();
+    }
+
+    const entry = collections[folder][index];
+    if (!entry) return Promise.resolve();
+
+    return new Promise(resolve => {
+
+      const img = new Image();
+
+      img.onload = () => {
+        entry.ready = true;
+        loaded[folder].add(index);
+        resolve();
+      };
+
+      img.onerror = () => {
+        entry.failed = true;
+        loaded[folder].add(index);
+        resolve();
+      };
+
+      img.src = imageURL(entry.path);
+    });
+  }
+
+  async function showImage(folder, index, prioritise = false) {
+
+    const item = cards[folder];
+    const list = collections[folder];
+
+    if (!item || !list.length) return;
+    if (index < 0 || index >= list.length) return;
+
+    active[folder] = index;
+    updateDots(folder);
+
+    if (prioritise) {
+      loadRemaining(folder);
+    }
+
+    await loadImage(folder, index);
+
+    const entry = list[index];
+
+    if (!entry || !entry.ready) {
+      item.info.textContent = "Image unavailable";
+      return;
+    }
+
+    item.image.classList.add("loading");
+    item.image.src = imageURL(entry.path);
+
+    item.image.alt =
+      `Tropic Gen fashion find ${index + 1} from folder ${folder.toUpperCase()}`;
+
+    item.placeholder.hidden = true;
+
+    item.image.onload = () => {
+      item.image.classList.remove("loading");
+    };
+
+    item.info.textContent = `${index + 1} / ${list.length}`;
+
+    updateDots(folder);
+  }
+
+  async function loadRemaining(folder) {
+
+    const list = collections[folder];
+
+    for (let i = 0; i < list.length; i++) {
+      await loadImage(folder, i);
+    }
+  }
+
+  async function progressiveLoading() {
+
+    const maximum = Math.max(
+      ...FOLDERS.map(folder => collections[folder].length)
+    );
+
+    for (let index = 0; index < maximum; index++) {
+
+      for (const folder of FOLDERS) {
+
+        if (collections[folder][index]) {
+
+          await loadImage(folder, index);
+
+          if (index === 0) {
+            await showImage(folder, 0);
+            renderDots(folder);
+          }
+        }
       }
+    }
+  }
+
+  async function initialise() {
+
+    try {
+
+      status.textContent = "Loading latest finds...";
+
+      await discoverImages();
 
       FOLDERS.forEach(folder => {
 
-        const prefix = `${BASE}${folder}/`;
+        collections[folder] = imageFiles[folder] || [];
 
-        imageFiles[folder] = data.tree
-
-          .filter(file => {
-
-            if (file.type !== "blob") return false;
-
-            if (!file.path.startsWith(prefix)) return false;
-
-            const filename = file.path.slice(prefix.length);
-
-            return /^\d+\.png$/i.test(filename);
-
-          })
-
-          .map(file => {
-
-            const filename = file.path.split("/").pop();
-
-            return {
-              number: Number(filename.replace(/\.png$/i, "")),
-              path: file.path
-            };
-
-          })
-
-          .sort((x, y) => x.number - y.number);
-
-      });
-
-    }
-
-
-    // Get public image URL.
-
-    function imageURL(path) {
-
-      return `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/${path}`;
-
-    }
-
-
-    // Build the dot navigation.
-
-    function renderDots(folder) {
-
-      const item = cards[folder];
-
-      const total = collections[folder].length;
-
-      item.dots.innerHTML = "";
-
-      if (total <= 1) return;
-
-      const count = total <= 3 ? total : 3;
-
-      for (let i = 0; i < count; i++) {
-
-        const dot = document.createElement("button");
-
-        dot.type = "button";
-        dot.className = "find-dot";
-
-        dot.setAttribute("aria-label", `Show image ${i + 1}`);
-
-        dot.addEventListener("click", event => {
-
-          event.stopPropagation();
-
-          let index = i;
-
-          if (total > 3) {
-
-            if (i === 0) index = 0;
-            else if (i === 2) index = total - 1;
-            else index = Math.min(
-              Math.max(active[folder], 1),
-              total - 2
-            );
-
-          }
-
-          showImage(folder, index, true);
-
-        });
-
-        item.dots.appendChild(dot);
-
-      }
-
-      updateDots(folder);
-
-    }
-
-
-    // Update active dot.
-
-    function updateDots(folder) {
-
-      const item = cards[folder];
-
-      if (!item) return;
-
-      const total = collections[folder].length;
-
-      const dots = [...item.dots.children];
-
-      dots.forEach((dot, index) => {
-
-        let isActive = false;
-
-        if (total <= 3) {
-          isActive = index === active[folder];
-        } else {
-          isActive =
-            (index === 0 && active[folder] === 0) ||
-            (index === 2 && active[folder] === total - 1) ||
-            (
-              index === 1 &&
-              active[folder] > 0 &&
-              active[folder] < total - 1
-            );
-        }
-
-        dot.classList.toggle("active", isActive);
-
-      });
-
-    }
-
-
-    // Load a specific image.
-
-    function loadImage(folder, index) {
-
-      if (loaded[folder].has(index)) {
-        return Promise.resolve();
-      }
-
-      const entry = collections[folder][index];
-
-      if (!entry) return Promise.resolve();
-
-      return new Promise(resolve => {
-
-        const img = new Image();
-
-        img.onload = () => {
-
-          entry.ready = true;
-          loaded[folder].add(index);
-
-          resolve();
-
-        };
-
-        img.onerror = () => {
-
-          entry.failed = true;
-          loaded[folder].add(index);
-
-          resolve();
-
-        };
-
-        img.src = imageURL(entry.path);
-
-      });
-
-    }
-
-
-    // Display an image.
-
-    async function showImage(folder, index, prioritise = false) {
-
-      const item = cards[folder];
-
-      const list = collections[folder];
-
-      if (!item || !list.length) return;
-
-      if (index < 0 || index >= list.length) return;
-
-      active[folder] = index;
-
-      updateDots(folder);
-
-      if (prioritise) {
-        loadRemaining(folder);
-      }
-
-      await loadImage(folder, index);
-
-      const entry = list[index];
-
-      if (!entry || !entry.ready) {
-
-        item.info.textContent = "Image unavailable";
-
-        return;
-
-      }
-
-      item.image.classList.add("loading");
-
-      item.image.src = imageURL(entry.path);
-
-      item.image.alt = `Tropic Gen fashion find ${index + 1} from folder ${folder.toUpperCase()}`;
-
-      item.placeholder.hidden = true;
-
-      item.image.onload = () => {
-        item.image.classList.remove("loading");
-      };
-
-      item.info.textContent =
-        `${index + 1} / ${list.length}`;
-
-      updateDots(folder);
-
-    }
-
-
-    // Load all remaining images in an opened folder.
-
-    async function loadRemaining(folder) {
-
-      const list = collections[folder];
-
-      for (let i = 0; i < list.length; i++) {
-
-        await loadImage(folder, i);
-
-      }
-
-    }
-
-
-    // Progressive loading: image 1 in every folder,
-    // then image 2 in every folder, etc.
-
-    async function progressiveLoading() {
-
-      let maximum = Math.max(
-        ...FOLDERS.map(folder => collections[folder].length)
-      );
-
-      for (let index = 0; index < maximum; index++) {
-
-        for (const folder of FOLDERS) {
-
-          if (collections[folder][index]) {
-
-            await loadImage(folder, index);
-
-            if (index === 0) {
-              await showImage(folder, 0);
-              renderDots(folder);
-            }
-
-          }
-
-        }
-
-      }
-
-    }
-
-
-    // Initialise collections.
-
-    async function initialise() {
-
-      try {
-
-        status.textContent = "Loading latest finds...";
-
-        await discoverImages();
-
-        FOLDERS.forEach(folder => {
-
-          collections[folder] = imageFiles[folder] || [];
-
-          if (!collections[folder].length) {
-
-            const item = cards[folder];
-
-            item.placeholder.textContent = "Coming soon";
-
-            item.info.textContent = "No images yet";
-
-          }
-
-        });
-
-        await progressiveLoading();
-
-        status.textContent = "Explore the latest Tropic Gen finds.";
-
-      } catch (error) {
-
-        console.error("Latest Finds:", error);
-
-        status.textContent =
-          "Latest Finds could not be loaded. Please try again later.";
-
-        FOLDERS.forEach(folder => {
+        if (!collections[folder].length) {
 
           const item = cards[folder];
 
-          if (!collections[folder].length) {
-            item.placeholder.textContent = "Unable to load";
-          }
+          item.placeholder.textContent = "Coming soon";
+          item.info.textContent = "No images yet";
+        }
+      });
 
-        });
+      await progressiveLoading();
 
+      status.textContent = "Explore the latest Tropic Gen finds.";
+
+    } catch (error) {
+
+      console.error("Latest Finds:", error);
+
+      status.textContent =
+        "Latest Finds could not be loaded. Please try again later.";
+
+      FOLDERS.forEach(folder => {
+        const item = cards[folder];
+
+        if (!collections[folder].length) {
+          item.placeholder.textContent = "Unable to load";
+        }
+      });
+    }
+  }
+
+  FOLDERS.forEach(folder => {
+
+    const item = cards[folder];
+    if (!item) return;
+
+    item.frame.addEventListener("click", () => {
+      loadRemaining(folder);
+    });
+
+    let startX = 0;
+    let startY = 0;
+
+    item.frame.addEventListener("touchstart", event => {
+      const touch = event.changedTouches[0];
+      startX = touch.clientX;
+      startY = touch.clientY;
+    }, { passive: true });
+
+    item.frame.addEventListener("touchend", event => {
+
+      const touch = event.changedTouches[0];
+
+      const dx = touch.clientX - startX;
+      const dy = touch.clientY - startY;
+
+      if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy)) {
+        return;
       }
 
-    }
+      const next = dx < 0
+        ? active[folder] + 1
+        : active[folder] - 1;
 
+      if (next >= 0 && next < collections[folder].length) {
+        showImage(folder, next, true);
+      }
 
-    // Prioritise the folder the visitor interacts with.
+    }, { passive: true });
 
-    FOLDERS.forEach(folder => {
+    item.frame.tabIndex = 0;
 
-      const item = cards[folder];
+    item.frame.addEventListener("keydown", event => {
 
-      if (!item) return;
+      if (event.key === "ArrowRight") {
+        showImage(folder, active[folder] + 1, true);
+      }
 
-      item.frame.addEventListener("click", () => {
-
-        loadRemaining(folder);
-
-      });
-
-      // Swipe support.
-
-      let startX = 0;
-      let startY = 0;
-
-      item.frame.addEventListener("touchstart", event => {
-
-        const touch = event.changedTouches[0];
-
-        startX = touch.clientX;
-        startY = touch.clientY;
-
-      }, { passive: true });
-
-      item.frame.addEventListener("touchend", event => {
-
-        const touch = event.changedTouches[0];
-
-        const dx = touch.clientX - startX;
-        const dy = touch.clientY - startY;
-
-        if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy)) {
-          return;
-        }
-
-        const next = dx < 0
-          ? active[folder] + 1
-          : active[folder] - 1;
-
-        if (next >= 0 && next < collections[folder].length) {
-          showImage(folder, next, true);
-        }
-
-      }, { passive: true });
-
-      // Keyboard navigation.
-
-      item.frame.tabIndex = 0;
-
-      item.frame.addEventListener("keydown", event => {
-
-        if (event.key === "ArrowRight") {
-          showImage(folder, active[folder] + 1, true);
-        }
-
-        if (event.key === "ArrowLeft") {
-          showImage(folder, active[folder] - 1, true);
-        }
-
-      });
+      if (event.key === "ArrowLeft") {
+        showImage(folder, active[folder] - 1, true);
+      }
 
     });
+  });
 
+  initialise();
 
-    initialise();
+})();
+</script>
 
-  })();
+<!-- COOKIE CONSENT LOGIC -->
 
-  </script>
+<script>
+(() => {
 
+  const KEY = "tg_cookie_consent";
 
-  <!-- ==================================
-       COOKIE CONSENT LOGIC
-  =================================== -->
+  const banner = document.getElementById("cookieBanner");
+  const settings = document.getElementById("cookieSettings");
+  const essential = document.getElementById("cookieEssential");
+  const accept = document.getElementById("cookieAccept");
 
-  <script>
+  function openBanner() {
+    banner.hidden = false;
+    banner.setAttribute("aria-hidden", "false");
+  }
 
-  (() => {
+  function closeBanner() {
+    banner.hidden = true;
+    banner.setAttribute("aria-hidden", "true");
+  }
 
-    const KEY = "tg_cookie_consent";
+  function saveConsent(analytics) {
 
-    const banner = document.getElementById("cookieBanner");
+    const consent = {
+      essential: true,
+      analytics: analytics,
+      date: new Date().toISOString()
+    };
 
-    const settings = document.getElementById("cookieSettings");
+    const value = JSON.stringify(consent);
 
-    const essential = document.getElementById("cookieEssential");
+    localStorage.setItem(KEY, value);
 
-    const accept = document.getElementById("cookieAccept");
+    document.cookie =
+      `${KEY}=${encodeURIComponent(value)}; max-age=${180 * 24 * 60 * 60}; path=/Tropic-gen.com/; SameSite=Lax; Secure`;
 
+    document.dispatchEvent(
+      new CustomEvent("tg:consent", {
+        detail: consent
+      })
+    );
 
-    function openBanner() {
+    closeBanner();
+  }
 
-      banner.hidden = false;
+  if (!localStorage.getItem(KEY)) {
+    openBanner();
+  }
 
-      banner.setAttribute("aria-hidden", "false");
+  essential.addEventListener("click", () => {
+    saveConsent(false);
+  });
 
-    }
+  accept.addEventListener("click", () => {
+    saveConsent(true);
+  });
 
+  settings.addEventListener("click", () => {
+    openBanner();
+  });
 
-    function closeBanner() {
+  window.addEventListener("tg:open-cookie-settings", () => {
+    openBanner();
+  });
 
-      banner.hidden = true;
+})();
+</script>
 
-      banner.setAttribute("aria-hidden", "true");
-
-    }
-
-
-    function saveConsent(analytics) {
-
-      const consent = {
-        essential: true,
-        analytics: analytics,
-        date: new Date().toISOString()
-      };
-
-      const value = JSON.stringify(consent);
-
-      localStorage.setItem(KEY, value);
-
-      document.cookie =
-        `${KEY}=${encodeURIComponent(value)}; max-age=${180 * 24 * 60 * 60}; path=/Tropic-gen.com/; SameSite=Lax; Secure`;
-
-      document.dispatchEvent(
-        new CustomEvent("tg:consent", {
-          detail: consent
-        })
-      );
-
-      closeBanner();
-
-    }
-
-
-    if (!localStorage.getItem(KEY)) {
-      openBanner();
-    }
-
-
-    essential.addEventListener("click", () => {
-      saveConsent(false);
-    });
-
-
-    accept.addEventListener("click", () => {
-      saveConsent(true);
-    });
-
-
-    settings.addEventListener("click", () => {
-      openBanner();
-    });
-
-
-    window.addEventListener("tg:open-cookie-settings", () => {
-      openBanner();
-    });
-
-
-  })();
-
-  </script>
-
-
-  <!-- Shared JavaScript -->
-  <script src="site.js" defer></script>
+<script src="site.js" defer></script>
 
 </body>
 </html>

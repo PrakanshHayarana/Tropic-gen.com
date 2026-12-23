@@ -37,12 +37,41 @@
       overflow: hidden;
     }
 
+    /* Transparent logo in the top-left of the hero */
+
     .hero {
+      position: relative;
       isolation: isolate;
     }
 
     .hero-artwork {
       z-index: 0;
+    }
+
+    .hero-brand-mark {
+      position: absolute;
+      z-index: 3;
+      top: 24px;
+      left: 24px;
+      width: clamp(145px, 19vw, 235px);
+      height: auto;
+      object-fit: contain;
+      pointer-events: none;
+    }
+
+    /* Original logo and brand text above the intro eyebrow */
+
+    .intro-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .intro-brand img {
+      height: 38px;
+      width: auto;
+      object-fit: contain;
     }
 
     .find-card {
@@ -140,6 +169,12 @@
     }
 
     @media(max-width:600px) {
+      .hero-brand-mark {
+        top: 16px;
+        left: 16px;
+        width: clamp(115px, 30vw, 155px);
+      }
+
       .cookie-banner {
         left: 12px;
         right: 12px;
@@ -167,10 +202,7 @@
 
 <header class="site-header" id="siteHeader">
 
-  <a href="home.html" class="brand" aria-label="Tropic Gen Home">
-    <img src="logo.png" alt="Tropic Gen logo">
-    <span>Tropic Gen</span>
-  </a>
+  <!-- Original header branding moved to the introduction section -->
 
   <nav class="main-nav" aria-label="Main navigation">
     <a href="home.html">Home</a>
@@ -216,6 +248,14 @@
       fetchpriority="high"
     >
 
+    <!-- Transparent logo added to the top-left corner -->
+
+    <img
+      class="hero-brand-mark"
+      src="assets/logo_trasparent.png"
+      alt="Tropic Gen"
+    >
+
     <div class="hero-content">
 
       <span class="eyebrow">THE TROPIC GEN EDIT</span>
@@ -245,6 +285,13 @@
   <!-- INTRODUCTION -->
 
   <section class="intro reveal">
+
+    <!-- Original logo.png and Tropic Gen text moved here -->
+
+    <a href="home.html" class="brand intro-brand" aria-label="Tropic Gen Home">
+      <img src="logo.png" alt="Tropic Gen logo">
+      <span>Tropic Gen</span>
+    </a>
 
     <span class="eyebrow">WELCOME TO TROPIC GEN</span>
 

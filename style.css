@@ -1,0 +1,788 @@
+
+/* =========================================
+   TROPIC GEN — GLOBAL STYLESHEET
+   ========================================= */
+
+/* 1. BRAND VARIABLES */
+
+:root {
+  --palm: #0f2b22;
+  --palm-deep: #081813;
+  --sand: #f2e9d8;
+  --papaya: #e8703a;
+  --cream: #fffaf0;
+  --muted: #647067;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Manrope", Arial, sans-serif;
+
+  --header-height: 76px;
+  --page-padding: clamp(20px, 6vw, 88px);
+
+  --transition: 300ms ease;
+}
+
+
+/* 2. RESET AND BASE */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--palm);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+body,
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: var(--palm);
+  color: var(--cream);
+}
+
+
+/* 3. SHARED TYPOGRAPHY */
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 500;
+}
+
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.19em;
+  text-transform: uppercase;
+  color: var(--papaya);
+}
+
+
+/* 4. HEADER AND NAVIGATION */
+
+.site-header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 1000;
+  height: var(--header-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--page-padding);
+
+  background: transparent;
+  border-bottom: 1px solid transparent;
+
+  transition:
+    background var(--transition),
+    border-color var(--transition),
+    box-shadow var(--transition);
+}
+
+.site-header.scrolled {
+  background: rgba(255, 250, 240, 0.94);
+  border-bottom-color: rgba(15, 43, 34, 0.09);
+  box-shadow: 0 5px 25px rgba(8, 24, 19, 0.04);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--palm);
+  font-family: var(--font-display);
+  font-size: 27px;
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  white-space: nowrap;
+}
+
+.brand img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(20px, 3vw, 42px);
+}
+
+.main-nav a {
+  position: relative;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: color var(--transition);
+}
+
+.main-nav a:hover {
+  color: var(--papaya);
+}
+
+.main-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -7px;
+  width: 0;
+  height: 1px;
+  background: var(--papaya);
+  transition: width var(--transition);
+}
+
+.main-nav a:hover::after {
+  width: 100%;
+}
+
+
+/* 5. HAMBURGER BUTTON */
+
+.menu-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 0;
+  background: transparent;
+  color: var(--palm);
+  padding: 10px 0 10px 10px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.menu-icon {
+  width: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.menu-icon span {
+  width: 100%;
+  height: 1.5px;
+  background: currentColor;
+  transition: transform var(--transition);
+}
+
+.menu-toggle[aria-expanded="true"] .menu-icon span:first-child {
+  transform: translateY(3.75px) rotate(45deg);
+}
+
+.menu-toggle[aria-expanded="true"] .menu-icon span:last-child {
+  transform: translateY(-3.75px) rotate(-45deg);
+}
+
+
+/* 6. MENU OVERLAY */
+
+.menu-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 24px 40px;
+
+  background: var(--palm-deep);
+  color: var(--cream);
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+
+  transition:
+    opacity 350ms ease,
+    visibility 350ms ease;
+}
+
+.menu-overlay.active,
+.menu-overlay.open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.menu-links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.menu-links a {
+  font-family: var(--font-display);
+  font-size: clamp(30px, 7vw, 54px);
+  transition: color var(--transition);
+}
+
+.menu-links a:hover {
+  color: var(--papaya);
+}
+
+
+/* 7. HERO SECTION */
+
+.hero {
+  position: relative;
+  min-height: min(850px, 100svh);
+  min-height: max(680px, 100svh);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: var(--sand);
+}
+
+.hero-image,
+.hero-artwork {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(8, 24, 19, 0.54) 0%,
+    rgba(8, 24, 19, 0.20) 48%,
+    rgba(8, 24, 19, 0.02) 100%
+  );
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: min(650px, 75%);
+  padding: 150px var(--page-padding) 90px;
+  color: var(--cream);
+}
+
+.hero-content h1 {
+  margin: 18px 0;
+  font-size: clamp(58px, 9vw, 112px);
+  line-height: 0.91;
+  letter-spacing: -0.055em;
+}
+
+.hero-description {
+  max-width: 390px;
+  font-size: 13px;
+  line-height: 1.9;
+  color: rgba(255, 250, 240, 0.88);
+}
+
+.hero-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 24px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid currentColor;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: color var(--transition);
+}
+
+.hero-link:hover {
+  color: var(--papaya);
+}
+
+.hero-side-note {
+  position: absolute;
+  z-index: 2;
+  right: var(--page-padding);
+  bottom: 45px;
+  color: var(--cream);
+  font-size: 9px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+
+/* 8. INTRODUCTION */
+
+.intro {
+  padding: clamp(90px, 13vw, 170px) var(--page-padding);
+  text-align: center;
+  background: var(--cream);
+}
+
+.intro h2 {
+  max-width: 900px;
+  margin: 22px auto;
+  font-size: clamp(42px, 7vw, 82px);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+}
+
+.intro p {
+  max-width: 530px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2;
+}
+
+
+/* 9. EDITORIAL SECTION */
+
+.editorial {
+  position: relative;
+  padding: clamp(70px, 10vw, 130px) var(--page-padding);
+  background: var(--sand);
+}
+
+.editorial h2 {
+  max-width: 760px;
+  margin: 18px 0;
+  font-size: clamp(42px, 7vw, 80px);
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+}
+
+.editorial p {
+  max-width: 470px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+
+/* 10. LATEST FINDS */
+
+.latest-finds {
+  padding: clamp(85px, 11vw, 145px) var(--page-padding);
+  background: var(--cream);
+}
+
+.finds-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 20px;
+  margin-bottom: 42px;
+}
+
+.finds-heading h2 {
+  margin: 10px 0 0;
+  font-size: clamp(42px, 6vw, 72px);
+  line-height: 0.95;
+}
+
+.finds-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 2.5vw, 34px);
+}
+
+.find-card {
+  min-width: 0;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.find-image-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background: var(--sand);
+}
+
+.find-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 600ms cubic-bezier(.2,.7,.2,1);
+}
+
+.find-card:hover .find-image {
+  transform: scale(1.035);
+}
+
+.find-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.find-card-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 17px 0;
+}
+
+.find-card-info h3 {
+  margin: 0;
+  font-size: clamp(19px, 2vw, 25px);
+}
+
+.find-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.find-dot {
+  width: 5px;
+  height: 5px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(15, 43, 34, 0.25);
+  transition:
+    background var(--transition),
+    transform var(--transition);
+}
+
+.find-dot.active {
+  background: var(--papaya);
+  transform: scale(1.35);
+}
+
+.finds-status {
+  margin-top: 25px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+
+/* 11. STATEMENT SECTION */
+
+.statement {
+  padding: clamp(100px, 14vw, 180px) var(--page-padding);
+  text-align: center;
+  background: var(--palm);
+  color: var(--cream);
+}
+
+.statement h2 {
+  max-width: 1000px;
+  margin: 0 auto;
+  font-size: clamp(48px, 9vw, 105px);
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+}
+
+.statement p {
+  max-width: 450px;
+  margin: 30px auto 0;
+  color: rgba(255, 250, 240, 0.72);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+
+/* 12. FOOTER */
+
+.site-footer {
+  padding: 65px var(--page-padding) 30px;
+  background: var(--palm-deep);
+  color: var(--cream);
+}
+
+.site-footer a {
+  transition: color var(--transition);
+}
+
+.site-footer a:hover {
+  color: var(--papaya);
+}
+
+.site-footer p {
+  color: rgba(255, 250, 240, 0.65);
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+.site-footer .brand {
+  color: var(--cream);
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 50px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(255, 250, 240, 0.15);
+  color: rgba(255, 250, 240, 0.55);
+  font-size: 10px;
+}
+
+
+/* 13. REVEAL ANIMATIONS */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 750ms ease,
+    transform 750ms cubic-bezier(.2,.7,.2,1);
+}
+
+.reveal.visible,
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* 14. TABLET RESPONSIVENESS */
+
+@media (max-width: 900px) {
+  :root {
+    --header-height: 68px;
+  }
+
+  .finds-grid {
+    gap: 18px;
+  }
+
+  .hero-content {
+    width: 85%;
+  }
+}
+
+
+/* 15. MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+  :root {
+    --page-padding: 22px;
+    --header-height: 64px;
+  }
+
+  .site-header {
+    padding-inline: 18px;
+  }
+
+  .brand {
+    font-size: 24px;
+  }
+
+  .brand img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .main-nav {
+    gap: 14px;
+  }
+
+  .main-nav a {
+    font-size: 9px;
+  }
+
+  .menu-toggle {
+    gap: 7px;
+    font-size: 9px;
+  }
+
+  .menu-icon {
+    width: 21px;
+  }
+
+  .hero {
+    min-height: 760px;
+    min-height: 100svh;
+    align-items: end;
+  }
+
+  .hero-image,
+  .hero-artwork {
+    object-position: 58% center;
+  }
+
+  .hero::after {
+    background: linear-gradient(
+      0deg,
+      rgba(8, 24, 19, 0.72) 0%,
+      rgba(8, 24, 19, 0.25) 52%,
+      rgba(8, 24, 19, 0.02) 100%
+    );
+  }
+
+  .hero-content {
+    width: 100%;
+    padding: 0 22px 105px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(57px, 15vw, 82px);
+  }
+
+  .hero-description {
+    max-width: 310px;
+    font-size: 12px;
+  }
+
+  .hero-side-note {
+    right: 22px;
+    bottom: 25px;
+  }
+
+  .intro {
+    padding-block: 95px;
+  }
+
+  .editorial {
+    padding-block: 80px;
+  }
+
+  .finds-heading {
+    margin-bottom: 28px;
+  }
+
+  .finds-grid {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    padding-bottom: 5px;
+  }
+
+  .finds-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .find-card {
+    flex: 0 0 82%;
+    scroll-snap-align: start;
+  }
+
+  .find-image-frame {
+    aspect-ratio: 4 / 5;
+  }
+
+  .find-card-info {
+    padding-block: 13px;
+  }
+
+  .statement {
+    padding-block: 105px;
+  }
+
+  .site-footer {
+    padding-top: 55px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+
+/* 16. SMALL MOBILE SCREENS */
+
+@media (max-width: 380px) {
+  .main-nav {
+    gap: 10px;
+  }
+
+  .main-nav a {
+    font-size: 8px;
+  }
+
+  .brand {
+    font-size: 21px;
+  }
+
+  .menu-toggle {
+    font-size: 8px;
+  }
+
+  .find-card {
+    flex-basis: 88%;
+  }
+}
+
+
+/* 17. ACCESSIBILITY: REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
